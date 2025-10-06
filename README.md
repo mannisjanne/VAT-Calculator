@@ -1,0 +1,2 @@
+PILVIPALVELUT WEB-KEHITYKSESSÄ
+HARJOITUS 10. Azure Developer CLI -templaatti
